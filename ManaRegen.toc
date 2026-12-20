@@ -1,7 +1,8 @@
 ## Interface: 16001
 ## Title: ManaRegen
-## Notes: Shows your current mana regeneration as percent of max mana per second, next to the mana bar.
+## Notes: Shows your current mana regeneration next to the mana bar, as percent of max mana per second, mana per second or mana per 5 seconds.
 ## IconTexture: Interface\Icons\Spell_Magic_ManaGain
-## Version: 0.1.0
+## Version: 0.2.0
+## SavedVariables: ManaRegenDB
 
 ManaRegen.lua
